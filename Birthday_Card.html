@@ -1,0 +1,1030 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kamalika 🖤</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#30231f;
+  --muted:#49372f;
+  --cream:#f3eadc;
+  --paper:#fff9f1;
+  --peach:#ead8cd;
+  --rose:#cba9a3;
+  --sage:#dce2d4;
+  --lavender:#e4deeb;
+  --gold:#80613e;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  overflow-x:hidden;
+}
+
+.screen{
+  display:none;
+  min-height:100vh;
+  padding:55px 22px;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.screen.active{
+  display:flex;
+  animation:pageEnter .8s ease both;
+}
+
+@keyframes pageEnter{
+  from{opacity:0;transform:translateY(22px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.content{
+  width:100%;
+  max-width:650px;
+  text-align:center;
+  position:relative;
+  z-index:2;
+}
+
+h1,h2,h3{
+  font-family:'Playfair Display',serif;
+  font-weight:500;
+}
+
+h1{
+  font-size:clamp(2.8rem,10vw,5rem);
+  line-height:1.12;
+}
+
+h2{
+  font-size:clamp(2rem,7vw,3.2rem);
+  margin-bottom:18px;
+}
+
+h3{
+  font-size:1.5rem;
+  margin-bottom:12px;
+}
+
+p{
+  color:var(--muted);
+  line-height:1.9;
+  font-size:15px;
+}
+
+.eyebrow{
+  letter-spacing:3px;
+  font-size:10px;
+  font-weight:700;
+  color:var(--gold);
+  margin-bottom:22px;
+}
+
+.small-line{
+  width:55px;
+  height:1px;
+  background:var(--gold);
+  margin:22px auto;
+}
+
+button{
+  border:0;
+  background:var(--peach);
+  color:var(--ink);
+  padding:15px 25px;
+  border-radius:35px;
+  font-family:inherit;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1px;
+  cursor:pointer;
+  margin:12px 5px;
+  transition:.3s;
+  box-shadow:0 7px 20px #80613e18;
+}
+
+button:active{transform:scale(.95)}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px #80613e25;
+}
+
+footer{
+  position:absolute;
+  bottom:17px;
+  left:0;
+  right:0;
+  text-align:center;
+  font-size:9px;
+  letter-spacing:2px;
+  color:#806c5e;
+}
+
+/* Opening */
+
+#opening{background:var(--cream)}
+
+.open-title{animation:softReveal 1.5s ease both}
+.open-name{animation:softReveal 1.8s .3s both}
+.open-sub{animation:softReveal 1.8s .6s both}
+
+@keyframes softReveal{
+  from{
+    opacity:0;
+    transform:translateY(25px);
+    filter:blur(5px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+    filter:blur(0);
+  }
+}
+
+/* Floating petals */
+
+.petal{
+  position:absolute;
+  top:-40px;
+  font-size:19px;
+  opacity:.55;
+  pointer-events:none;
+  z-index:1;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  0%{
+    transform:translateY(-30px) rotate(0deg);
+    opacity:0;
+  }
+  10%{opacity:.6}
+  90%{opacity:.5}
+  100%{
+    transform:translateY(110vh) rotate(300deg);
+    opacity:0;
+  }
+}
+
+/* Birthday */
+
+#birthday{background:#f0e1d7}
+
+.birthday-title{animation:zoomReveal 1.2s ease both}
+
+@keyframes zoomReveal{
+  from{opacity:0;transform:scale(.82)}
+  to{opacity:1;transform:scale(1)}
+}
+
+.gift{
+  width:115px;
+  height:100px;
+  margin:30px auto;
+  position:relative;
+  cursor:pointer;
+  animation:giftFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes giftFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-9px)}
+}
+
+.gift-box{
+  position:absolute;
+  bottom:0;
+  left:8px;
+  width:100px;
+  height:70px;
+  background:#c99d8c;
+  border-radius:5px;
+}
+
+.gift-box:before{
+  content:"";
+  position:absolute;
+  left:40px;
+  top:0;
+  width:18px;
+  height:100%;
+  background:#f5e6d2;
+}
+
+.gift-lid{
+  position:absolute;
+  top:15px;
+  left:0;
+  width:115px;
+  height:20px;
+  background:#b88779;
+  border-radius:5px;
+  transform-origin:left bottom;
+  transition:transform .8s;
+  z-index:2;
+}
+
+.gift-lid:after{
+  content:"";
+  position:absolute;
+  width:22px;
+  height:22px;
+  border:5px solid #f5e6d2;
+  border-radius:50% 50% 0 50%;
+  left:42px;
+  top:-20px;
+  transform:rotate(35deg);
+}
+
+.gift.open .gift-lid{
+  transform:rotate(-35deg) translate(-15px,-25px);
+}
+
+.gift-message{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 1s,opacity 1s;
+  opacity:0;
+}
+
+.gift-message.show{
+  max-height:130px;
+  opacity:1;
+}
+
+.sparkle{
+  position:absolute;
+  font-size:20px;
+  animation:sparkleUp 1.4s ease-out forwards;
+  pointer-events:none;
+}
+
+@keyframes sparkleUp{
+  0%{
+    opacity:0;
+    transform:translate(0,0) scale(.4);
+  }
+  30%{opacity:1}
+  100%{
+    opacity:0;
+    transform:translate(var(--x),-90px) scale(1.4);
+  }
+}
+
+/* Memories */
+
+.memory{
+  background:var(--paper);
+  padding:32px 25px;
+  border-radius:20px;
+  margin:18px 0;
+  box-shadow:0 10px 35px #80613e12;
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s,transform .8s;
+}
+
+.memory.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.memory-number{
+  font-size:11px;
+  color:var(--gold);
+  letter-spacing:3px;
+  margin-bottom:15px;
+}
+
+/* Story */
+
+#story{background:#e5e8dd}
+
+.timeline{
+  text-align:left;
+  margin:30px auto;
+  max-width:450px;
+  border-left:1px solid #a69b83;
+  padding-left:25px;
+}
+
+.timeline-item{
+  padding:0 0 32px;
+  position:relative;
+  opacity:0;
+  transform:translateX(20px);
+  transition:.8s;
+}
+
+.timeline-item.visible{
+  opacity:1;
+  transform:translateX(0);
+}
+
+.timeline-item:before{
+  content:"";
+  position:absolute;
+  left:-31px;
+  top:6px;
+  width:11px;
+  height:11px;
+  border-radius:50%;
+  background:#b98d79;
+  box-shadow:0 0 0 5px #e5e8dd;
+}
+
+/* Anime */
+
+#anime{background:#e7e2eb}
+
+.anime-card{
+  background:#f9f5fa;
+  padding:24px;
+  border-radius:20px;
+  margin:17px 0;
+  box-shadow:0 8px 25px #49372f10;
+  transition:transform .4s,box-shadow .4s;
+  animation:softReveal .8s both;
+}
+
+.anime-card:hover{
+  transform:scale(1.025);
+  box-shadow:0 12px 30px #49372f18;
+}
+
+.anime-card p{font-size:14px}
+
+/* Letter */
+
+#letter{background:#eee2d5}
+
+.envelope{
+  width:220px;
+  height:145px;
+  margin:35px auto;
+  background:#d5b9a8;
+  position:relative;
+  border-radius:5px;
+  cursor:pointer;
+  box-shadow:0 12px 25px #49372f18;
+}
+
+.envelope:before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  border-left:110px solid transparent;
+  border-right:110px solid transparent;
+  border-top:90px solid #bd9685;
+  transform-origin:top;
+  transition:transform .8s;
+  z-index:3;
+}
+
+.envelope.open:before{
+  transform:rotateX(180deg);
+}
+
+.envelope:after{
+  content:"🖤";
+  position:absolute;
+  top:55px;
+  left:95px;
+  font-size:27px;
+  z-index:4;
+}
+
+.letter-paper{
+  position:absolute;
+  bottom:8px;
+  left:10px;
+  width:200px;
+  height:125px;
+  background:#fff9f1;
+  padding:18px;
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:transform 1s;
+  z-index:2;
+}
+
+.envelope.open .letter-paper{
+  transform:translateY(-100px);
+}
+
+.letter-content{
+  display:none;
+  background:#fff9f1;
+  padding:30px 24px;
+  border-radius:18px;
+  margin-top:30px;
+  animation:softReveal 1s ease both;
+  text-align:center;
+}
+
+.letter-content.show{display:block}
+
+.letter-content p{margin-top:15px}
+
+.letter-content .signature{
+  margin-top:25px;
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  line-height:1.8;
+}
+
+/* Responsive */
+
+@media(max-width:400px){
+  .screen{padding:45px 18px}
+  p{font-size:14px}
+}
+</style>
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<!-- 1. Opening -->
+
+<section class="screen active" id="opening">
+  <div class="content">
+    <div class="eyebrow open-title">A LITTLE SURPRISE FOR</div>
+
+    <h1 class="open-name">Kamalika</h1>
+
+    <div class="small-line"></div>
+
+    <p class="open-sub">
+      Some people make ordinary days feel special.<br>
+      This little world is made just for you.
+    </p>
+
+    <br>
+
+    <button onclick="go('birthday')">
+      OPEN YOUR LITTLE WORLD ✨
+    </button>
+  </div>
+
+  <footer>MADE WITH LOVE · DECEMBER 16, 2026</footer>
+</section>
+
+
+<!-- 2. Birthday -->
+
+<section class="screen" id="birthday">
+  <div class="content">
+
+    <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+
+    <h1 class="birthday-title">
+      Happy Birthday<br>Kamalika!
+    </h1>
+
+    <div class="small-line"></div>
+
+    <p>
+      May your days be filled with little joys,<br>
+      beautiful moments and everything your heart wishes for.
+    </p>
+
+    <p style="margin-top:15px;font-family:'Playfair Display';font-size:19px">
+      If I could choose again,<br>
+      I would still choose you.
+    </p>
+
+    <div class="gift" id="gift" onclick="toggleGift()">
+      <div class="gift-lid"></div>
+      <div class="gift-box"></div>
+    </div>
+
+    <div class="gift-message" id="giftMessage">
+      <h3>A little reminder 🖤</h3>
+      <p>You are more special than words can ever explain.</p>
+    </div>
+
+    <button onclick="go('memory1')">
+      START THE MEMORIES →
+    </button>
+
+  </div>
+
+  <footer>MADE WITH LOVE · DECEMBER 16, 2026</footer>
+</section>
+
+
+<!-- 3. Memory 01 -->
+
+<section class="screen" id="memory1">
+  <div class="content">
+
+    <div class="eyebrow">A LITTLE LOOK BACK</div>
+
+    <div class="memory visible">
+      <div class="memory-number">MEMORY 01</div>
+
+      <h2>Where it all began</h2>
+
+      <p>
+        Three years in the same college, but somehow
+        our story started in the final year.
+      </p>
+
+      <p style="margin-top:15px">
+        January 2025. A simple beginning that became
+        something so meaningful.
+      </p>
+    </div>
+
+    <button onclick="go('memory2')">NEXT MEMORY →</button>
+
+  </div>
+
+  <footer>OUR LITTLE STORY 🖤</footer>
+</section>
+
+
+<!-- 4. Memory 02 -->
+
+<section class="screen" id="memory2">
+  <div class="content">
+
+    <div class="eyebrow">THE LITTLE THINGS</div>
+
+    <div class="memory">
+      <div class="memory-number">MEMORY 02</div>
+
+      <h2>Friendship days</h2>
+
+      <p>
+        Those evening calls, random conversations
+        and sharing even the smallest things.
+      </p>
+
+      <p style="margin-top:15px">
+        Nothing extraordinary was needed.
+        Just talking to you was enough to make a day better.
+      </p>
+    </div>
+
+    <button onclick="go('memory3')">NEXT MEMORY →</button>
+
+  </div>
+
+  <footer>OUR LITTLE STORY 🖤</footer>
+</section>
+
+
+<!-- 5. Memory 03 -->
+
+<section class="screen" id="memory3">
+  <div class="content">
+
+    <div class="eyebrow">A DAY TO REMEMBER</div>
+
+    <div class="memory">
+      <div class="memory-number">MEMORY 03</div>
+
+      <h2>April 9, 2025</h2>
+
+      <p>
+        The day you said yes.
+        A date that will always have a special place in my heart.
+      </p>
+
+      <p style="margin-top:15px">
+        Our first hand hold at the college annual function,
+        those little canteen chocolates...
+        simple moments, unforgettable memories.
+      </p>
+
+      <h3 style="margin-top:22px">Some moments stay forever 🖤</h3>
+    </div>
+
+    <button onclick="go('story')">OUR STORY →</button>
+
+  </div>
+
+  <footer>OUR LITTLE STORY 🖤</footer>
+</section>
+
+
+<!-- 6. Our Story -->
+
+<section class="screen" id="story">
+  <div class="content">
+
+    <div class="eyebrow">CHAPTERS OF US</div>
+
+    <h2>Our Story</h2>
+
+    <p>Every little moment became a part of something beautiful.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="memory-number">JANUARY 2025</div>
+        <h3>The Beginning</h3>
+        <p>When our paths started getting closer.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="memory-number">THE FRIENDSHIP</div>
+        <h3>Little Conversations</h3>
+        <p>Evening calls, laughter and countless things to share.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="memory-number">APRIL 9, 2025</div>
+        <h3>A New Chapter</h3>
+        <p>The day our story became something more.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="memory-number">THE LITTLE FIRSTS</div>
+        <h3>Beautiful Memories</h3>
+        <p>First hand hold, canteen chocolates and moments worth keeping.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="memory-number">AND STILL...</div>
+        <h3>More Chapters Ahead</h3>
+        <p>There are still so many beautiful moments waiting to happen.</p>
+      </div>
+
+    </div>
+
+    <button onclick="go('anime')">
+      A LITTLE ANIME CORNER →
+    </button>
+
+  </div>
+
+  <footer>OUR LITTLE STORY 🖤</footer>
+</section>
+
+
+<!-- 7. Anime Corner -->
+
+<section class="screen" id="anime">
+  <div class="content">
+
+    <div class="eyebrow">A LITTLE SOMETHING WE LOVE</div>
+
+    <h2>Our Anime Corner</h2>
+
+    <p>Some fictional stories have a special way of touching our hearts.</p>
+
+    <div class="anime-card">
+      <h3>Eren & Mikasa</h3>
+      <p>Attack on Titan</p>
+      <div class="small-line"></div>
+      <p>
+        A bond filled with memories, emotions
+        and a love that leaves a mark.
+      </p>
+    </div>
+
+    <div class="anime-card">
+      <h3>Hakuji & Koyuki</h3>
+      <p>Demon Slayer</p>
+      <div class="small-line"></div>
+      <p>
+        A gentle story that reminds us
+        how precious genuine love can be.
+      </p>
+    </div>
+
+    <div class="anime-card">
+      <h3>Takemichi & Hinata</h3>
+      <p>Tokyo Revengers</p>
+      <div class="small-line"></div>
+      <p>
+        A love that keeps choosing hope,
+        even through difficult times.
+      </p>
+    </div>
+
+    <div class="anime-card">
+      <h3>Gabimaru & Yui</h3>
+      <p>Hell's Paradise</p>
+      <div class="small-line"></div>
+      <p>
+        Even in a difficult world,
+        love gives someone a reason to keep going.
+      </p>
+    </div>
+
+    <button onclick="go('letter')">
+      ONE LAST LITTLE SURPRISE →
+    </button>
+
+  </div>
+
+  <footer>MADE WITH LOVE 🖤</footer>
+</section>
+
+
+<!-- 8. Final Letter -->
+
+<section class="screen" id="letter">
+  <div class="content">
+
+    <div class="eyebrow">SOMETHING FROM MY HEART</div>
+
+    <h2>A Little Letter</h2>
+
+    <p>There's something waiting inside...</p>
+
+    <div class="envelope" id="envelope" onclick="openLetter()">
+      <div class="letter-paper">For you, Kamalika</div>
+    </div>
+
+    <button id="letterButton" onclick="openLetter()">
+      OPEN YOUR LETTER 💌
+    </button>
+
+
+    <!-- Updated Love Letter -->
+
+    <div class="letter-content" id="letterContent">
+
+      <h2 style="font-size:28px">
+        Dear My Darling 🖤
+      </h2>
+
+      <div class="small-line"></div>
+
+      <p>
+        Happy Birthday, my Sweetheart, my Soulmate!
+      </p>
+
+      <p>
+        Sometimes, I don't even realise how often my thoughts
+        wander to you. In the middle of work, while doing
+        something random, or even when I'm doing nothing...
+        somehow, it's always you.
+      </p>
+
+      <p>
+        And maybe I'm always waiting too... waiting for that
+        little message, that random conversation, or just
+        a moment to talk with you. Even an ordinary day feels
+        special when I get to hear from you.
+      </p>
+
+      <div class="small-line"></div>
+
+      <h3>My Beautiful Girl...</h3>
+
+      <p>
+        I honestly don't know how to explain how beautiful
+        you are to my eyes. Sometimes, I just look at you
+        and words simply disappear. No matter how many times
+        I see you, I never feel like looking away.
+      </p>
+
+      <p>
+        Your smile, your little expressions, the way you look...
+        I just want to keep admiring you. I wish I could explain
+        what I see when I look at you, but I guess no words
+        will ever be enough.
+      </p>
+
+      <p style="font-family:'Playfair Display';font-size:19px">
+        If I had one wish, it would be to pause a moment
+        whenever I'm looking at you, just so I could admire
+        you a little longer.
+      </p>
+
+      <div class="small-line"></div>
+
+      <p>
+        You're not just someone I love.
+        You're someone my heart keeps coming back to,
+        every single day.
+      </p>
+
+      <p>
+        I hope this new year brings you happiness, peace,
+        confidence and countless reasons to smile.
+        You deserve all the beautiful things in this world.
+      </p>
+
+      <p>
+        Thank you for being such a beautiful part of my story.
+        No matter how many words I write, there will always
+        be more feelings that I cannot put into words.
+      </p>
+
+      <p class="signature">
+        Forever my Darling,<br>
+        With love,<br>
+        Tamil Selvan 🖤
+      </p>
+
+    </div>
+
+    <button onclick="go('opening')">↻ START AGAIN</button>
+
+  </div>
+
+  <footer>MADE WITH LOVE · DECEMBER 16, 2026</footer>
+</section>
+
+
+<script>
+
+// Screen navigation
+
+function go(id){
+
+  document.querySelectorAll('.screen').forEach(s=>{
+    s.classList.remove('active');
+  });
+
+  const target=document.getElementById(id);
+
+  target.classList.add('active');
+
+  window.scrollTo({
+    top:0,
+    behavior:'smooth'
+  });
+
+  setTimeout(()=>{
+    revealItems(target);
+  },150);
+
+}
+
+
+// Scroll reveal
+
+function revealItems(container){
+
+  const items=container.querySelectorAll(
+    '.memory,.timeline-item'
+  );
+
+  items.forEach((item,index)=>{
+
+    setTimeout(()=>{
+      item.classList.add('visible');
+    },index*220);
+
+  });
+
+}
+
+
+// Gift animation
+
+function toggleGift(){
+
+  const gift=document.getElementById('gift');
+
+  const message=document.getElementById('giftMessage');
+
+  gift.classList.toggle('open');
+
+  message.classList.toggle('show');
+
+  if(gift.classList.contains('open')){
+    createSparkles(gift);
+  }
+
+}
+
+
+// Sparkles
+
+function createSparkles(element){
+
+  const rect=element.getBoundingClientRect();
+
+  const symbols=['✦','✧','✨','·'];
+
+  for(let i=0;i<14;i++){
+
+    const sparkle=document.createElement('span');
+
+    sparkle.className='sparkle';
+
+    sparkle.textContent=symbols[i%symbols.length];
+
+    sparkle.style.left=(rect.left+rect.width/2)+'px';
+
+    sparkle.style.top=(rect.top+rect.height/2)+'px';
+
+    sparkle.style.setProperty(
+      '--x',
+      (Math.random()*160-80)+'px'
+    );
+
+    document.body.appendChild(sparkle);
+
+    setTimeout(()=>{
+      sparkle.remove();
+    },1500);
+
+  }
+
+}
+
+
+// Envelope animation
+
+function openLetter(){
+
+  const envelope=document.getElementById('envelope');
+
+  const content=document.getElementById('letterContent');
+
+  const button=document.getElementById('letterButton');
+
+  if(content.classList.contains('show')) return;
+
+  envelope.classList.add('open');
+
+  content.classList.add('show');
+
+  button.style.display='none';
+
+  setTimeout(()=>{
+
+    content.scrollIntoView({
+      behavior:'smooth',
+      block:'center'
+    });
+
+  },500);
+
+}
+
+
+// Floating flower petals
+
+function makePetals(){
+
+  const container=document.getElementById('petals');
+
+  const flowers=['✿','❀','✽','·'];
+
+  for(let i=0;i<13;i++){
+
+    const petal=document.createElement('span');
+
+    petal.className='petal';
+
+    petal.textContent=flowers[i%flowers.length];
+
+    petal.style.left=Math.random()*100+'%';
+
+    petal.style.animationDuration=
+      (9+Math.random()*12)+'s';
+
+    petal.style.animationDelay=
+      (-Math.random()*15)+'s';
+
+    petal.style.fontSize=
+      (12+Math.random()*12)+'px';
+
+    container.appendChild(petal);
+
+  }
+
+}
+
+
+// Initialize
+
+makePetals();
+
+revealItems(document.getElementById('opening'));
+
+</script>
+
+</body>
+</html>
